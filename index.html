@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madiba and the Rainbow People</title>
+<meta name="description" content="Madiba and the Rainbow People — a fable inspired by the life of Nelson Mandela, by Franck Ghislain Onguene. The Best Christmas Gift Ever: a fable about freedom, to read together. Paperback $12.99 · Kindle $4.99.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="canonical" href="https://madiba-rainbow-people.org/">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Madiba and the Rainbow People — The Best Christmas Gift Ever">
+<meta property="og:description" content="A fable inspired by the life of Nelson Mandela. A fable about freedom, to read together.">
+<meta property="og:image" content="https://madiba-rainbow-people.org/assets/img/og.jpg">
+<meta property="og:url" content="https://madiba-rainbow-people.org/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="assets/img/og.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/lm-roman-demi.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"Madiba and the Rainbow People","alternateName":"Madiba and the Rainbow People — A Fable Inspired by the Life of Nelson Mandela","author":{"@type":"Person","name":"Franck Ghislain Onguene"},"isbn":"9798146269627","inLanguage":"en","datePublished":"2026-12-05","numberOfPages":153,"image":"https://madiba-rainbow-people.org/assets/img/cover.jpg","workExample":[{"@type":"Book","bookFormat":"https://schema.org/Paperback","isbn":"9798146269627","offers":{"@type":"Offer","price":"12.99","priceCurrency":"USD","url":"https://www.amazon.com/dp/B0HTCNXQ21"}},{"@type":"Book","bookFormat":"https://schema.org/EBook","offers":{"@type":"Offer","price":"4.99","priceCurrency":"USD","url":"https://www.amazon.com/dp/B0HHHT22L9"}}]}</script>
+</head>
+<body class="gated">
+
+<!-- reusable signs: the empty shield (Nguni isihlangu), the arc ◠, the rising chevron, Sankofa -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5D67B"/><stop offset=".55" stop-color="#D4AF37"/><stop offset="1" stop-color="#8A6D2F"/></linearGradient>
+    <symbol id="shield" viewBox="0 0 100 240"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" vector-effect="non-scaling-stroke"><path d="M50 8C75 50 75 190 50 232C25 190 25 50 50 8Z" vector-effect="non-scaling-stroke"/><path d="M50 0V240" vector-effect="non-scaling-stroke"/><path d="M45 64H55M45 82H55M45 100H55M45 118H55M45 136H55M45 154H55M45 172H55" vector-effect="non-scaling-stroke"/></g></symbol>
+    <symbol id="shield-solid" viewBox="0 0 100 240"><path d="M50 8C75 50 75 190 50 232C25 190 25 50 50 8Z" fill="currentColor"/><path d="M50 0V240" stroke="#0B0B0C" stroke-width="6"/></symbol>
+    <symbol id="arcsig" viewBox="0 0 52 28"><path d="M3 26C3 12 13 3 26 3S49 12 49 26" fill="none" stroke="url(#gg)" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="chev" viewBox="0 0 44 28"><path d="M3 25L22 7L41 25M3 15L22 -3L41 15" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
+    <symbol id="bridge" viewBox="0 0 56 14"><circle cx="5" cy="7" r="4" fill="none" stroke="#D4AF37"/><circle cx="51" cy="7" r="4" fill="none" stroke="#D4AF37"/><path d="M10 7H46" stroke="#D4AF37" stroke-dasharray="2 4"/></symbol>
+    <symbol id="sankofa" viewBox="0 0 40 40"><path d="M20 36C10 28 4 21 4 13C4 7.5 8 4 13 4C16.5 4 19 6.5 20 9C21 6.5 23.5 4 27 4C32 4 36 7.5 36 13C36 21 30 28 20 36Z M13 12C11 12 10 14 11.5 15.5S15.5 15 15 12.5 M27 12C29 12 30 14 28.5 15.5S24.5 15 25 12.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z" fill="url(#gg)"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M6 3H10V21H6ZM14 3H18V21H14Z" fill="url(#gg)"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ THE GATE ============ -->
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <canvas id="gateRiver" aria-hidden="true"></canvas>
+  <div class="in">
+    <svg class="shield-fil" aria-hidden="true"><use href="#shield"/></svg>
+    <p class="mention">A fable inspired by the life of Nelson Mandela</p>
+    <h1 id="gateTitle" class="gold">MADIBA</h1>
+    <p class="q">“A river remembers what kings forget.”</p>
+    <div class="lisere" id="gateLisere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="btns">
+      <button class="btn btn-gold" id="enterSound">Enter the river <small>with sound</small></button>
+      <button class="btn btn-line" id="enterSilent">Enter in silence</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ NAVIGATION: the seven-beat border ============ -->
+<header id="nav" aria-label="Seven arcs">
+  <a class="brand" href="#book" aria-label="Madiba and the Rainbow People — home"><svg class="arcsig" aria-hidden="true"><use href="#arcsig"/></svg><span class="gold">MADIBA</span></a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="arcs">Arcs <svg width="22" height="12" aria-hidden="true"><use href="#arcsig"/></svg></button>
+  <ol id="arcs">
+    <li><a href="#book" style="--c:var(--a1)"><span><b>I</b>The Book</span></a></li>
+    <li><a href="#history" style="--c:var(--a2)"><span><b>II</b>The History</span></a></li>
+    <li><a href="#fable" style="--c:var(--a3)"><span><b>III</b>The Fable</span></a></li>
+    <li><a href="#word" style="--c:var(--a4)"><span><b>IV</b>The Word</span></a></li>
+    <li><a href="#voices" style="--c:var(--a5)"><span><b>V</b>The Voices</span></a></li>
+    <li><a href="#events" style="--c:var(--a6)"><span><b>VI</b>Events</span></a></li>
+    <li><a href="#press" style="--c:var(--a7)"><span><b>VII</b>Press &amp; Contact</span></a></li>
+  </ol>
+  <div class="beads" aria-label="Reading progress"><i style="--c:var(--a1)"></i><i style="--c:var(--a2)"></i><i style="--c:var(--a3)"></i><i style="--c:var(--a4)"></i><i style="--c:var(--a5)"></i><i style="--c:var(--a6)"></i><i style="--c:var(--a7)"></i></div>
+  <a class="btn btn-gold" href="#buy">Buy the book</a>
+</header>
+<div id="mfrieze" data-ill="frieze" data-n="7" data-w="60" data-h="22" aria-hidden="true"></div>
+<aside class="pillar l" data-ill="pillar" aria-hidden="true"></aside>
+<aside class="pillar r" data-ill="pillar" data-rev="1" aria-hidden="true"></aside>
+<a id="stickyBuy" data-asin="B0HTCNXQ21" href="https://www.amazon.com/dp/B0HTCNXQ21" rel="noopener" aria-label="Buy Madiba and the Rainbow People on Amazon">
+  <img src="assets/img/cover.jpg" alt="" width="40" height="64"><span><b>Buy on Amazon</b><small>Paperback $12.99 · Kindle $4.99</small></span>
+</a>
+
+<main>
+<!-- ============ I · THE BOOK · violet · The Twilight of Kings ============ -->
+<section id="book" class="arc" data-arc="1" aria-labelledby="t-book">
+  <canvas class="river" id="heroRiver" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero">
+      <div class="cover-wrap rv">
+        <div class="halo" data-ill="halo" aria-hidden="true"></div>
+        <figure class="cover" id="cover" style="margin:0"><img src="assets/img/cover.jpg" width="1280" height="2048" alt="Cover of Madiba and the Rainbow People by Franck Ghislain Onguene: a rainbow arching over a child raising his hand at sunrise."></figure>
+      </div>
+      <div class="hero-txt">
+        <div class="crest crest-l rv" data-ill="crest" data-i="0" aria-hidden="true"></div>
+        <p class="mention rv"><b>Arc I</b> · The Twilight of Kings</p>
+        <h1 id="t-book" class="rv d1"><span class="gold">MADIBA</span></h1>
+        <p class="and rv d1">and the Rainbow People</p>
+        <p class="mention rv d2">A fable inspired by the life of Nelson Mandela · Franck Ghislain Onguene</p>
+        <div class="season rv d2" id="season">
+          <span class="mention" data-s="kicker">Christmas 2026</span>
+          <div class="ttl gold" data-s="title">The Best Christmas Gift Ever</div>
+          <div class="sub" data-s="sub">a fable about freedom, to read together.</div>
+        </div>
+        <div class="buy rv d3" id="buy">
+          <p class="mention" id="avail">Available now on Amazon</p>
+          <div class="row">
+            <a class="btn btn-gold" data-asin="B0HTCNXQ21" href="https://www.amazon.com/dp/B0HTCNXQ21" rel="noopener">Paperback <small>$12.99</small></a>
+            <a class="btn btn-line" data-asin="B0HHHT22L9" href="https://www.amazon.com/dp/B0HHHT22L9" rel="noopener">Kindle <small>$4.99</small></a>
+            <div class="market" role="group" aria-label="Amazon store">
+              <button aria-pressed="true" data-host="www.amazon.com">.com</button><button aria-pressed="false" data-host="www.amazon.ca">.ca</button><button aria-pressed="false" data-host="www.amazon.fr">.fr</button>
+            </div>
+          </div>
+          <p class="prices">Paperback, 153 pages · ISBN 9798146269627 · Prices shown on Amazon.com</p>
+          <div class="qr-card"><img src="assets/img/qr-amazon.png" width="92" height="92" alt="QR code to the book on Amazon"><span class="mention">Scan to buy<br>on your phone</span></div>
+          <p class="jury">Presented and selected by the jury of the ‘Voix d’Afriques’ 2020 literary contest, organized by Radio France Internationale &amp; Éditions JC Lattès</p>
+          <div class="share" aria-label="Share">
+            <span class="mention">Share</span>
+            <a data-share="whatsapp" href="#" rel="noopener">WhatsApp</a><a data-share="facebook" href="#" rel="noopener">Facebook</a><a data-share="x" href="#" rel="noopener">X</a><a data-share="linkedin" href="#" rel="noopener">LinkedIn</a><button data-share="copy">Copy link</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trailer">
+      <p class="mention rv">Trailer · The Prophecy</p>
+      <div class="player iris" data-video="a" data-label="Trailer · The Prophecy">
+        <img src="assets/img/trailer-a_1280x720.jpg" alt="" data-h="assets/img/trailer-a_1280x720.jpg" data-v="assets/img/trailer-a_720x1280.jpg">
+        <button class="play" aria-label="Play the trailer The Prophecy"><span><svg aria-hidden="true"><use href="#play"/></svg></span></button>
+      </div>
+    </div>
+    <div class="lisere foot-lisere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- ============ II · THE HISTORY · indigo · The Long Night ============ -->
+<section id="history" class="arc" data-arc="2" aria-labelledby="t-history">
+  <div class="wrap">
+    <header class="head">
+      <div class="crest" data-ill="crest" data-i="1" aria-hidden="true"></div>
+      <span class="num">II</span>
+      <span class="kicker mention">The Long Night</span>
+      <h2 id="t-history" class="gold rv">From Fable to Fact</h2>
+      <p class="sub rv d1">Bridges, not equivalences.</p>
+    </header>
+    <div class="disclaimer rv">
+      <svg class="shield-fil" aria-hidden="true"><use href="#shield"/></svg>
+      <p>The story you have just read is a fable. At no point does it recount the actual facts of South African history, and none of the characters who populate it is the portrait of a real person. The Unzueng-Zuè kingdom is not South Africa; the Chakwa Bwana kingdom is not the apartheid regime; Madiba is not Nelson Mandela.</p>
+      <p>What this fable offers is an allegory — an indirect language, meant to let those who read it, young and old, grasp the philosophical and social stakes faced by oppressed peoples across the world, yesterday, today, and no doubt tomorrow.</p>
+      <p>For readers curious to know more about the correspondences that fed this fable, here are a few keys — bridges, not equivalences.</p>
+      <p class="mention" style="text-align:center;margin-top:28px">Appendix II of the book · <i>From Fable to Fact</i></p>
+    </div>
+
+    <figure class="scene-fig rv"><div class="ill-scene" data-ill="island"></div><figcaption class="mention">Twenty-seven moons · twenty-seven years</figcaption></figure>
+    <p class="mention" style="text-align:center;margin-top:clamp(40px,6vw,64px)">Nine bridges</p>
+    <ol class="bgrid"><li class="bcard rv"><div class="emb" data-ill="emblem" data-i="0" data-pic="shield"></div><div class="bt"><p class="f gold">Madiba <small>(Chimanga)</small></p><p class="h">Nelson Mandela</p><p class="short">A modest childhood, a nickname that became legend, resistance, prison — and peace.</p><details><summary>Read the appendix</summary><p>Madiba (Chimanga) draws on Nelson Mandela's own path: a modest childhood, a birth name later carried alongside a nickname that became legend, a gradual commitment to resistance, imprisonment, and finally the role of peacemaker.</p></details></div></li><li class="bcard rv"><div class="emb" data-ill="emblem" data-i="1" data-pic="flame"></div><div class="bt"><p class="f gold">Winzilé</p><p class="h">Winnie Madikizela-Mandela</p><p class="short">The voice outside the walls, and a women’s resistance of her own.</p><details><summary>Read the appendix</summary><p>Winzilé draws on Winnie Madikizela-Mandela: tireless determination, the role of spokesperson through the years of captivity, and the founding of a resistance movement of her own among women.</p></details></div></li><li class="bcard rv"><div class="emb" data-ill="emblem" data-i="2" data-pic="circle7"></div><div class="bt"><p class="f gold">The Chikubandé</p><p class="h">The women’s movements · ANC Women’s League</p><p class="short">The women who carried the struggle.</p><details><summary>Read the appendix</summary><p>The Chikubandé evoke, without reproducing them, the women's movements that accompanied the struggle against apartheid, including the ANC Women's League.</p></details></div></li><li class="bcard rv"><div class="emb" data-ill="emblem" data-i="3" data-pic="spear"></div><div class="bt"><p class="f gold">The Anuüg</p><p class="h">The ANC · Umkhonto we Sizwe <span class="date">1961</span></p><p class="short">A youth in resistance, and its armed wing.</p><details><summary>Read the appendix</summary><p>The Anuüg evokes, in principle, a youth resistance movement comparable, in its historical role, to the ANC (African National Congress) and its armed wing, Umkhonto we Sizwe, co-founded by Nelson Mandela in 1961.</p></details></div></li><li class="bcard rv"><div class="emb" data-ill="emblem" data-i="4" data-pic="moon"></div><div class="bt"><p class="f gold">Twenty-seven moons</p><p class="h">Twenty-seven years · Robben Island <span class="date">27 years</span></p><p class="short">The exact length of the captivity.</p><details><summary>Read the appendix</summary><p>Rubinda Ilandè and the twenty-seven moons of imprisonment echo, in their exact length, the twenty-seven years Nelson Mandela spent imprisoned, most of them on Robben Island.</p></details></div></li><li class="bcard rv"><div class="emb" data-ill="emblem" data-i="5" data-pic="star"></div><div class="bt"><p class="f gold">Kwamé</p><p class="h">Chris Hani <span class="date">April 1993</span></p><p class="short">A death on the eve of peace.</p><details><summary>Read the appendix</summary><p>Kwamé's death, occurring at the exact moment peace seemed secured, draws on the assassination of Chris Hani, leader of the South African Communist Party and an ANC figure, killed in April 1993 — while the negotiations ending apartheid were nearing completion, and whose death very nearly derailed the entire peace process.</p></details></div></li><li class="bcard rv"><div class="emb" data-ill="emblem" data-i="6" data-pic="rainbow"></div><div class="bt"><p class="f gold">The Rainbow Fraternity</p><p class="h">The “rainbow nation” · the 1996 Constitution <span class="date">1996</span></p><p class="short">Tutu’s words, Mandela’s nation.</p><details><summary>Read the appendix</summary><p>Madiba's final speech and the Rainbow Fraternity evoke the spirit of the “rainbow nation,” a phrase coined by Archbishop Desmond Tutu and taken up by Nelson Mandela to describe post-apartheid South Africa, as well as the South African Constitution signed in 1996.</p></details></div></li><li class="bcard rv"><div class="emb" data-ill="emblem" data-i="0" data-pic="bridge"></div><div class="bt"><p class="f gold">Nafi’s question</p><p class="h">Xenophobia today <span class="date">Today</span></p><p class="short">Those who once sheltered the struggle, turned away.</p><details><summary>Read the appendix</summary><p>Nafi's question echoes, without naming it, a challenge South Africa faces today: rising xenophobia toward nationals of other African countries — even as several of those countries, Angola, Mozambique, and Zambia among others, supported, sheltered, and protected, at the risk of their own security, ANC combatants during the years of struggle.</p></details></div></li><li class="bcard rv"><div class="emb" data-ill="emblem" data-i="1" data-pic="stone"></div><div class="bt"><p class="f gold">The Kémith stone</p><p class="h">Pure invention</p><p class="short">How a system grants itself the means of its own domination.</p><details><summary>Read the appendix</summary><p>The Kémith stone and the Urunkwandè alchemy, by contrast, have no direct historical equivalent: they are pure invention, meant to give shape, within the fable's world, to what no ordinary word suffices to describe — the way a system can grant itself the means of its own domination.</p></details></div></li></ol>
+    <p class="rv" style="max-width:760px;margin:40px auto 0;text-align:center;color:var(--muted)">These correspondences are not strict keys to decoding: they are bridges, which each reader is free to cross or leave aside.</p>
+    <blockquote class="monument rv"><span class="gold">For a fable, told well, has never needed to be true in order to tell the truth.</span><cite>Appendix II · From Fable to Fact</cite></blockquote>
+
+    <div class="memorial rv" aria-labelledby="t-mem">
+      <span class="flame" aria-hidden="true"></span>
+      <p class="mention" id="t-mem">In memory</p>
+      <p class="dates gold">5 December 2013 <span>·</span> 5 December 2026</p>
+      <p class="lead" style="margin:0;max-width:46ch">Nelson Mandela died on 5 December 2013. Thirteen years later, to the day, the fable inspired by his life comes into the world.</p>
+    </div>
+    <div class="sec-cta rv"><p class="q">Cross the bridges in the book.</p><div class="row"><a class="btn btn-gold" data-asin="B0HTCNXQ21" href="https://www.amazon.com/dp/B0HTCNXQ21" rel="noopener">Paperback <small>$12.99</small></a><a class="btn btn-line" data-asin="B0HHHT22L9" href="https://www.amazon.com/dp/B0HHHT22L9" rel="noopener">Kindle <small>$4.99</small></a></div></div>
+    <div class="lisere foot-lisere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- ============ III · THE FABLE · blue · The Forbidden Water ============ -->
+<section id="fable" class="arc" data-arc="3" aria-labelledby="t-fable">
+  <div class="wrap">
+    <header class="head">
+      <div class="crest" data-ill="crest" data-i="2" aria-hidden="true"></div>
+      <span class="num">III</span>
+      <span class="kicker mention">The Forbidden Water</span>
+      <h2 id="t-fable" class="gold rv">Told by the River Itself</h2>
+      <p class="sub rv d1">“I am the Umfè, and I do not forget easily.”</p>
+    </header>
+    <figure class="scene-fig shores rv"><p class="lbl mention">The Unzueng-Zuè · <b>the Rainbow People</b></p><div class="ill-scene" data-ill="banks"></div><p class="lbl mention" style="color:#EF8A2E">The Chakwa Bwana</p></figure>
+    <div class="syn">
+      <div class="rv">
+        <p class="q-big gold">“A river remembers what kings forget.”</p>
+        <p class="lead">Two peoples, two shores. On one side, the Unzueng-Zuè — the Rainbow People — who once welcomed their neighbors to the sound of the balafon. On the other, the Chakwa Bwana, who answered that welcome with betrayal, exile, and the night of the giant knives.</p>
+        <p class="lead">Born in the reserve under the seventh rain, Madiba grows up behind a hedge he is forbidden to cross. With Winzilé, granddaughter of a beheaded priestess, he will give an entire people back its voice — before twenty-seven moons of darkness close over him.</p>
+        <p class="lead">Told by the river itself: a fable in seven colors, inspired by the life of Nelson Mandela.</p>
+        <p class="q" style="font-size:22px;color:var(--g3)">Can a people who have known hunger ever forget what it teaches?</p>
+      </div>
+      <aside class="rv d1" aria-label="The seven arcs of the book">
+        <p class="mention" style="margin-bottom:8px">A fable in seven colors</p>
+        <ol class="map">
+          <li style="--c:var(--a1)"><span class="n">I</span><span class="nm"><i class="sw"></i>The Twilight of Kings</span><span class="ch">The River That Divides and Joins · The White Swallow · The Alliance</span></li>
+          <li style="--c:var(--a2)"><span class="n">II</span><span class="nm"><i class="sw"></i>The Long Night</span><span class="ch">Twelve Moons · The Giant Knives · The Child of the Seventh Rain</span></li>
+          <li style="--c:var(--a3)"><span class="n">III</span><span class="nm"><i class="sw"></i>The Forbidden Water</span><span class="ch">The Moon in Broad Daylight · The Herb That Glows at Night · Under the Tree</span></li>
+          <li style="--c:var(--a4)"><span class="n">IV</span><span class="nm"><i class="sw"></i>What Grows</span><span class="ch">Abakwa's Lamp · Anuüg · The Spear</span></li>
+          <li style="--c:var(--a5)"><span class="n">V</span><span class="nm"><i class="sw"></i>The Darkening Sky</span><span class="ch">The Other Shore · Rubinda Ilandè</span></li>
+          <li style="--c:var(--a6)"><span class="n">VI</span><span class="nm"><i class="sw"></i>The Ember</span><span class="ch">The Moon's Incense · The Chikubandé · The Initiation</span></li>
+          <li style="--c:var(--a7)"><span class="n">VII</span><span class="nm"><i class="sw"></i>Blood and Dawn</span><span class="ch">The Flank of Mount Tinienda · The Sacrifice · The Kémith Stone · Those Who Are Not From Here</span></li>
+        </ol>
+      </aside>
+    </div>
+
+    <div class="people" id="people">
+      <h3>The Unzueng-Zuè People</h3>
+      <div class="who rv"><svg aria-hidden="true" style="color:var(--a3)"><use href="#shield-solid"/></svg><b>Madiba <span style="font-size:.75em">(Chimanga)</span></b><p>Son of Mâ Nyembé, founder of the Anuüg, leader of the resistance and later king of the rainbow kingdom.</p></div>
+      <div class="who rv"><svg aria-hidden="true" class="shield-fil"><use href="#shield"/></svg><b>Winzilé</b><p>Granddaughter of the last Chikubandé beheaded by Minzinzela, founder of the Chikubandé, queen of the Unzueng-Zuè people.</p></div>
+      <div class="who rv"><svg aria-hidden="true" class="shield-fil"><use href="#shield"/></svg><b>Chubandé</b><p>Last Unzueng-Zuè king before the exile, beheaded on the night of the giant knives.</p></div>
+      <div class="who rv"><svg aria-hidden="true" class="shield-fil"><use href="#shield"/></svg><b>Mâ Nyembé</b><p>Madiba's mother.</p></div>
+      <div class="who rv"><svg aria-hidden="true" class="shield-fil"><use href="#shield"/></svg><b>Wandji</b><p>One of Chubandé's former guards, survivor of the night of the giant knives, mentor to Madiba.</p></div>
+      <div class="who rv"><svg aria-hidden="true" class="shield-fil"><use href="#shield"/></svg><b>Tembé <span style="font-size:.75em">(Ma Tembé)</span></b><p>Unzueng-Zuè priestess, elder of the reserve.</p></div>
+      <div class="who rv"><svg aria-hidden="true" class="shield-fil"><use href="#shield"/></svg><b>Ba Nkolo</b><p>Old griot, keeper of memory and prophecy.</p></div>
+      <div class="who rv"><svg aria-hidden="true" class="shield-fil"><use href="#shield"/></svg><b>Nafi</b><p>Refugee from a people destroyed upstream on the Umfè, taken in at Ninzili.</p></div>
+      <h3>The Chakwa Bwana People</h3>
+      <div class="who rv"><svg aria-hidden="true" style="color:#9a958a"><use href="#shield"/></svg><b>Minzinzela</b><p>Chakwa Bwana king, third of the name.</p></div>
+      <div class="who rv"><svg aria-hidden="true" style="color:#9a958a"><use href="#shield"/></svg><b>Chissapenza</b><p>Oracle and keeper of Rubinda Ilandè.</p></div>
+    </div>
+
+    <div class="trailer">
+      <p class="mention rv">Trailer · Minzinzela</p>
+      <div class="player iris" data-video="b" data-label="Trailer · Minzinzela">
+        <img src="assets/img/trailer-b_1280x720.jpg" alt="" data-h="assets/img/trailer-b_1280x720.jpg" data-v="assets/img/trailer-b_720x1280.jpg">
+        <button class="play" aria-label="Play the trailer Minzinzela"><span><svg aria-hidden="true"><use href="#play"/></svg></span></button>
+      </div>
+    </div>
+    <div class="sec-cta rv"><p class="q">The river tells the rest.</p><div class="row"><a class="btn btn-gold" data-asin="B0HTCNXQ21" href="https://www.amazon.com/dp/B0HTCNXQ21" rel="noopener">Paperback <small>$12.99</small></a><a class="btn btn-line" data-asin="B0HHHT22L9" href="https://www.amazon.com/dp/B0HHHT22L9" rel="noopener">Kindle <small>$4.99</small></a></div></div>
+    <div class="lisere foot-lisere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- ============ IV · THE WORD · green · What Grows ============ -->
+<section id="word" class="arc" data-arc="4" aria-labelledby="t-word">
+  <div class="wrap">
+    <header class="head">
+      <div class="crest" data-ill="crest" data-i="3" aria-hidden="true"></div>
+      <span class="num">IV</span>
+      <span class="kicker mention">What Grows</span>
+      <h2 id="t-word" class="gold rv">Two Stories That Form Only One</h2>
+      <p class="sub rv d1">From the author's foreword</p>
+    </header>
+
+    <div class="author">
+      <figure class="portrait rv" style="margin:0">
+        <svg class="shield-fil" aria-hidden="true"><use href="#shield"/></svg>
+        <div class="iris"><img src="assets/img/author-portrait.jpg" width="960" height="952" alt="Portrait of Franck Ghislain Onguene, arms crossed, wearing a mustard shirt with a patterned panel, on a black background."></div>
+        <span class="frame" aria-hidden="true"></span>
+        <figcaption><span class="mention"><b>Franck Ghislain Onguene</b></span></figcaption>
+      </figure>
+      <div class="rv d1">
+        <p class="opening">“How does a specialist in sports governance and economics come to write a fable inspired by the life of Nelson Mandela?”</p>
+        <p class="lead">The answer lies in two stories which, in hindsight, form only one.</p>
+        <p class="mention">— Foreword</p>
+      </div>
+    </div>
+
+    <ol class="sgrid"><li class="scard rv"><div class="emb" data-ill="emblem" data-i="3" data-pic="ball" data-w="150" data-h="110"></div><h3>Football, and apartheid</h3><p class="pull">“One of the most important chapters of that history: the relationship between football and the apartheid regime.”</p><details><summary>Read the foreword</summary><p>While working on the history of African football, I came across what remains, in my eyes, one of the most important chapters of that history: the relationship between football and the apartheid regime. That discovery sparked a curiosity that carried me far beyond sport. In the months that followed, I devoured an uncountable number of books on apartheid.</p></details></li><li class="scard rv"><div class="emb" data-ill="emblem" data-i="4" data-pic="book" data-w="150" data-h="110"></div><h3>A book in secondary school</h3><p class="pull">“A first glimpse of what that system had meant.”</p><details><summary>Read the foreword</summary><p>…continuing, without yet realizing it, a reading begun years earlier, in secondary school, with André Brink's <i>A Dry White Season</i>, which had already given me, as a teenager, a first glimpse of what that system had meant.</p></details></li><li class="scard rv"><div class="emb" data-ill="emblem" data-i="5" data-pic="africa_unity" data-w="150" data-h="110"></div><h3>First, an African</h3><p class="pull">“Before being a specialist in anything, I am first an African.”</p><details><summary>Read the foreword</summary><p>Because before being a specialist in anything, I am first an African — and apartheid is part of our shared history as an African people. Studying it let me understand a number of realities, and shaped me politically around a simple conviction: that of African unity. But above all, it let me discover what leadership truly means in the hardest of times. Nelson Mandela was, to me, its fullest embodiment.</p></details></li><li class="scard rv"><div class="emb" data-ill="emblem" data-i="2" data-pic="radio" data-w="150" data-h="110"></div><h3>A voice on the radio</h3><p class="pull">“The true trigger for this book… was <i>Archives d’Afrique</i>.”</p><details><summary>Read the foreword</summary><p>The true trigger for this book, the one that made me want to write rather than simply read, was <i>Archives d'Afrique</i>, Alain Foka's program broadcast on Radio France Internationale. Many young Africans raised on the continent, like me, grew up on that program, which introduced us to the great contemporary leaders of our history.</p></details></li><li class="scard rv"><div class="emb" data-ill="emblem" data-i="1" data-pic="mic" data-w="150" data-h="110"></div><h3>A first fable, chosen</h3><p class="pull">“That recognition moved me deeply.”</p><details><summary>Read the foreword</summary><p>The idea, originally, was larger than this one book: to eventually build a collector's volume gathering fables inspired by the lives of great African leaders. I had chosen to begin with Nelson Mandela. The manuscript was presented and selected by the jury of the ‘Voix d’Afriques’ 2020 literary contest, organized by Radio France Internationale &amp; Éditions JC Lattès. That recognition moved me deeply. In the years that followed, I kept developing the story, without ever quite bringing myself to publish it.</p></details></li></ol>
+    <div class="why rv">
+      <p class="mention" style="text-align:center">Why now · <b>three reasons</b></p>
+      <div class="reasons">
+        <div class="reason"><div class="emb sm" data-ill="emblem" data-i="6" data-pic="scroll" data-w="90" data-h="110"></div><span class="mention">Symbolic</span><p>Thirty years since the rainbow nation’s Constitution, signed in 1996. Thirteen years since Mandela’s passing, on 5 December.</p><details><summary>Read the foreword</summary><p>This year, 2026, marks thirty years since the signing of the rainbow nation's Constitution by Nelson Mandela in 1996. December 5th of this same year will also mark thirteen years since his passing.</p></details></div>
+        <div class="reason"><div class="emb sm" data-ill="emblem" data-i="5" data-pic="bridge" data-w="90" data-h="110"></div><span class="mention">Urgent</span><p>Xenophobia is rising. A fable can tell the young what that history truly looked like.</p><details><summary>Read the foreword</summary><p>South Africa has, in recent years, become one of the African continent's countries most affected by xenophobia. […] I wanted to believe that, transformed into a fable, it could reach a wider share of African youth, letting them understand, by an indirect path, what that history truly looked like — and perhaps draw from it the very lessons we should never, collectively, have forgotten.</p></details></div>
+        <div class="reason"><div class="emb sm" data-ill="emblem" data-i="1" data-pic="flame" data-w="90" data-h="110"></div><span class="mention">Intimate</span><p>Winnie Mandela kept the flame visible for twenty-seven years. Winzilé owes her a great deal.</p><details><summary>Read the foreword</summary><p>In almost every account given of Nelson Mandela, one name always comes up, but rarely with the weight it deserves: that of Winnie Mandela. For twenty-seven years, while he remained locked away, it was she who kept the flame visible on the outside […]. The character of Winzilé owes her a great deal.</p></details></div>
+      </div>
+    </div>
+    <div class="link-card rv"><div class="emb" data-ill="emblem" data-i="0" data-pic="chain" data-w="150" data-h="110"></div><div><h3>A modest link</h3><p class="pull">“May it be a modest link in that larger chain: the right of peoples to self-determination.”</p><details><summary>Read the foreword</summary><p>This book claims to resolve none of the debates it touches on. It simply wishes to stand, in its own way, alongside those who still fight today against inequality between peoples — in South Africa, in Palestine, and everywhere this struggle remains to be fought. May it be a modest link in that larger chain: the right of peoples to self-determination.</p></details></div></div>
+
+    <div class="selected">
+      <svg width="40" height="40" style="color:var(--g2)" aria-hidden="true"><use href="#sankofa"/></svg>
+      <p class="formula gold rv">Presented and selected by the jury of the ‘Voix d’Afriques’ 2020 literary contest, organized by Radio France Internationale &amp; Éditions JC Lattès</p>
+      <p class="mention rv d1">RFI · <i style="text-transform:none;letter-spacing:.02em">De vive(s) voix</i> · 28 October 2019</p>
+      <div class="rfi rv d1">
+        <div class="player iris" id="rfiPlayer">
+          <video id="rfiVideo" preload="none" playsinline poster="assets/img/rfi-poster.jpg" src="assets/video/madiba_rfi_de-vives-voix_2019.mp4"></video>
+          <div class="caps" id="rfiCaps" aria-live="off"></div>
+          <button class="play" aria-label="Play the RFI interview"><span><svg aria-hidden="true"><use href="#play"/></svg></span></button>
+        </div>
+        <div class="capbar" role="group" aria-label="Subtitles">
+          <span class="mention">Subtitles</span>
+          <button aria-pressed="true" data-cap="en">English</button><button aria-pressed="false" data-cap="fr">Français</button><button aria-pressed="false" data-cap="off">Off</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="bio rv">
+      <h3 class="gold">The Author</h3>
+      <p class="lead">A Cameroonian specialist in sports governance and economics, trained at ESSTIC and IRIC; a lecturer in international sports marketing who worked alongside the Confederation of African Football; a former radio and television host in Cameroon. <i>Madiba and the Rainbow People</i> is his first work of fiction.</p>
+      <details><summary>Full biography</summary>
+      <p>Franck Ghislain Onguene is a Cameroonian specialist in sports governance and economics, trained at the École supérieure des sciences et techniques de l'information et de la communication (ESSTIC) and later at the Institut des relations internationales du Cameroun (IRIC). This training in international relations gave him a deeper grasp of African geopolitics and geostrategy, both through history and through the continent's contemporary leaders.</p>
+      <p>A consultant and lecturer in international sports marketing, he has worked alongside the Confederation of African Football and contributed to the organization of the 2021 Africa Cup of Nations.</p>
+      <p>A former marketing director for Canon de Yaoundé, and a radio and television host in Cameroon (Vox Africa, Vision 4, CRTV, L'Hebdo Journal), he now divides his life between Cameroon and the United States.</p>
+      <p>A Pan-African thinker long engaged in reflection on sports governance and African unity, he publishes <i>Madiba and the Rainbow People</i> as his first work of fiction.</p></details>
+    </div>
+    <div class="sec-cta rv"><p class="q">The whole story is in the book.</p><div class="row"><a class="btn btn-gold" data-asin="B0HTCNXQ21" href="https://www.amazon.com/dp/B0HTCNXQ21" rel="noopener">Paperback <small>$12.99</small></a><a class="btn btn-line" data-asin="B0HHHT22L9" href="https://www.amazon.com/dp/B0HHHT22L9" rel="noopener">Kindle <small>$4.99</small></a></div></div>
+    <div class="lisere foot-lisere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- ============ V · THE VOICES · yellow · The Darkening Sky ============ -->
+<section id="voices" class="arc" data-arc="5" aria-labelledby="t-voices">
+  <div class="wrap">
+    <header class="head">
+      <div class="crest" data-ill="crest" data-i="4" aria-hidden="true"></div>
+      <span class="num">V</span>
+      <span class="kicker mention">The Darkening Sky</span>
+      <h2 id="t-voices" class="gold rv">The Voice of the Umfè</h2>
+      <p class="sub rv d1">The golden wave is the river speaking. Listen to the prologue.</p>
+    </header>
+    <div class="sky-back" data-ill="sky" aria-hidden="true"></div>
+    <div class="listen rv">
+      <div class="wave"><canvas id="voiceWave" aria-hidden="true"></canvas></div>
+      <p class="nowline" id="nowline" aria-live="polite">Prologue — The River Speaks</p>
+      <div class="controls">
+        <button class="pp" id="pp" aria-label="Play the prologue"><svg aria-hidden="true"><use href="#play"/></svg></button>
+        <div class="progress" id="prog" role="slider" aria-label="Position in the prologue" aria-valuemin="0" aria-valuemax="199" aria-valuenow="0" tabindex="0"><div><i></i></div></div>
+        <span class="time" id="ptime">0:00 / 3:19</span>
+      </div>
+      <audio id="prologue" preload="none" src="assets/audio/madiba_prologue_en.mp3"></audio>
+    </div>
+
+    <div class="cast" aria-label="The voices you will hear">
+      <div><svg aria-hidden="true" style="color:#D4AF37"><use href="#shield-solid"/></svg><p style="margin:0"><b>Umfè</b><span>The river · narrator</span></p></div>
+      <div><svg aria-hidden="true" style="color:var(--a1)"><use href="#shield-solid"/></svg><p style="margin:0"><b>Chubandé</b><span>King of the Rainbow People</span></p></div>
+      <div><svg aria-hidden="true" style="color:var(--a4)"><use href="#shield-solid"/></svg><p style="margin:0"><b>Tembé</b><span>Priestess</span></p></div>
+      <div><svg aria-hidden="true" style="color:#E9E6DF"><use href="#shield-solid"/></svg><p style="margin:0"><b>Minzinzela</b><span>King of the Chakwa Bwana</span></p></div>
+      <div><svg aria-hidden="true" style="color:var(--a7)"><use href="#shield-solid"/></svg><p style="margin:0"><b>Wandji</b><span>Royal guard</span></p></div>
+      <div><svg aria-hidden="true" style="color:var(--a5)"><use href="#shield-solid"/></svg><p style="margin:0"><b>Mâ Nyembé</b><span>Madiba's mother</span></p></div>
+      <div><svg aria-hidden="true" style="color:var(--a6)"><use href="#shield-solid"/></svg><p style="margin:0"><b>Madiba</b><span>As a child</span></p></div>
+      <div><svg aria-hidden="true" style="color:var(--a3)"><use href="#shield-solid"/></svg><p style="margin:0"><b>Ba Nkolo</b><span>The griot</span></p></div>
+    </div>
+
+    <div class="marathon rv">
+      <div class="big gold">24<small>DECEMBER</small></div>
+      <div>
+        <p class="mention">The Christmas Eve marathon</p>
+        <h3 class="gold">One night, the whole river</h3>
+        <p>The audiobook, chapter after chapter, live on YouTube on 24 December 2026. Link and times announced here.</p>
+        <div class="langs" id="langs"><span class="ok">English</span><span class="tbc" data-fr-master="false">Français · to be confirmed</span></div>
+      </div>
+    </div>
+    <div class="sec-cta rv"><p class="q">Hear the river — then read it.</p><div class="row"><a class="btn btn-gold" data-asin="B0HTCNXQ21" href="https://www.amazon.com/dp/B0HTCNXQ21" rel="noopener">Paperback <small>$12.99</small></a><a class="btn btn-line" data-asin="B0HHHT22L9" href="https://www.amazon.com/dp/B0HHHT22L9" rel="noopener">Kindle <small>$4.99</small></a></div></div>
+    <div class="lisere foot-lisere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- ============ VI · EVENTS · orange · The Ember ============ -->
+<section id="events" class="arc" data-arc="6" aria-labelledby="t-events">
+  <div class="wrap">
+    <header class="head">
+      <div class="crest" data-ill="crest" data-i="5" aria-hidden="true"></div>
+      <span class="num">VI</span>
+      <span class="kicker mention">The Ember</span>
+      <h2 id="t-events" class="gold rv">Three Seasons, One Fable</h2>
+      <p class="sub rv d1">From Christmas to Black History Month to the Francophonie.</p>
+    </header>
+    <div class="windows">
+      <div class="window rv" data-window="christmas"><span class="flag">Now</span><div class="emb" data-ill="emblem" data-i="6" data-pic="gift" data-w="96" data-h="120"></div><span class="when">December 2026</span><h3 class="gold">The Best Christmas Gift Ever</h3><p>A fable about freedom, to read together — released on 5 December, the day Nelson Mandela passed away thirteen years ago.</p></div>
+      <div class="window rv d1" data-window="bhm"><span class="flag">Now</span><div class="emb" data-ill="emblem" data-i="4" data-pic="sankofa" data-w="96" data-h="120"></div><span class="when">February 2027</span><h3 class="gold">Black History Month</h3><p>A river remembers what kings forget. A fable to pass on, from one generation to the next.</p></div>
+      <div class="window rv d2" data-window="francophonie"><span class="flag">Now</span><div class="emb" data-ill="emblem" data-i="2" data-pic="globe" data-w="96" data-h="120"></div><span class="when">March 2027 · 20 March</span><h3 class="gold">The Francophonie</h3><p>A story first written in French, for the International Day of La Francophonie and the Festival de la Francophonie.</p></div>
+    </div>
+    <ol class="agenda" id="agenda">
+      <li data-date="2026-12-05"><div class="d gold">5 Dec<small>2026</small></div><span class="em" aria-hidden="true"></span><div><h4>Release on Amazon</h4><p>Paperback $12.99 · Kindle $4.99. Thirteen years to the day after the death of Nelson Mandela, on 5 December 2013.</p></div></li>
+      <li data-date="2026-12-10"><div class="d gold">10 Dec<small>2026</small></div><span class="em" aria-hidden="true"></span><div><h4>Chicago · Thirty years of the Constitution</h4><p>The South African Constitution was signed at Sharpeville on 10 December 1996 — Human Rights Day.</p><span class="tag">Details to be announced</span></div></li>
+      <li data-date="2026-12-24"><div class="d gold">24 Dec<small>2026</small></div><span class="em" aria-hidden="true"></span><div><h4>The Christmas Eve marathon</h4><p>The audiobook, live on YouTube.</p><span class="tag">Link to be announced</span></div></li>
+      <li data-date="2027-01-11"><div class="d gold">11 Jan<small>2027</small></div><span class="em" aria-hidden="true"></span><div><h4>Washington, DC</h4><p>The fable comes to the capital.</p><span class="tag">Details to be announced</span></div></li>
+      <li data-date="2027-02-01"><div class="d gold">Feb<small>2027</small></div><span class="em" aria-hidden="true"></span><div><h4>Black History Month</h4><p>Readings and conversations around the fable.</p><span class="tag">Programme to be announced</span></div></li>
+      <li data-date="2027-03-20"><div class="d gold">20 Mar<small>2027</small></div><span class="em" aria-hidden="true"></span><div><h4>Festival de la Francophonie</h4><p>International Day of La Francophonie.</p><span class="tag">Programme to be announced</span></div></li>
+    </ol>
+    <div class="sec-cta rv"><p class="q">The Best Christmas Gift Ever.</p><div class="row"><a class="btn btn-gold" data-asin="B0HTCNXQ21" href="https://www.amazon.com/dp/B0HTCNXQ21" rel="noopener">Paperback <small>$12.99</small></a><a class="btn btn-line" data-asin="B0HHHT22L9" href="https://www.amazon.com/dp/B0HHHT22L9" rel="noopener">Kindle <small>$4.99</small></a></div></div>
+    <div class="lisere foot-lisere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- ============ VII · PRESS & CONTACT · red · Blood and Dawn ============ -->
+<section id="press" class="arc" data-arc="7" aria-labelledby="t-press">
+  <div class="dawn" data-ill="dawn" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="head">
+      <div class="crest" data-ill="crest" data-i="6" aria-hidden="true"></div>
+      <span class="num">VII</span>
+      <span class="kicker mention">Blood and Dawn</span>
+      <h2 id="t-press" class="gold rv">Press &amp; Contact</h2>
+      <p class="sub rv d1">Everything you need to tell the story.</p>
+    </header>
+    <div class="press">
+      <div class="kit rv">
+        <p class="mention"><b>Press kit</b></p>
+        <dl class="facts">
+          <dt>Title</dt><dd>Madiba and the Rainbow People — A Fable Inspired by the Life of Nelson Mandela</dd>
+          <dt>Author</dt><dd>Franck Ghislain Onguene</dd>
+          <dt>Release</dt><dd>5 December 2026 · Amazon</dd>
+          <dt>Formats</dt><dd>Paperback, 6 × 9 in, 153 pages · $12.99<br>Kindle · $4.99</dd>
+          <dt>ISBN</dt><dd>9798146269627</dd>
+        </dl>
+        <ul><li>Fact sheet (PDF)</li><li>Cover, back cover and 3D packshots in high resolution</li><li>Author portrait and biography</li><li>Official campaign visuals</li></ul>
+        <a class="btn btn-gold" href="assets/press/madiba_presskit.zip" download>Download the press kit</a>
+      </div>
+      <div class="kit rv d1">
+        <p class="mention"><b>Contact</b></p>
+        <p class="contact-mail"><a href="mailto:contact@madiba-rainbow-people.org">contact@madiba-rainbow-people.org</a></p>
+        <p style="color:var(--muted);font-size:17px;margin:0">Press, interviews, readings, schools and organizations.</p>
+        <hr class="rake" style="--arc:var(--a7);margin:12px 0">
+        <form class="news" id="news" novalidate>
+          <label class="mention" for="email"><b>The river's news</b> · release, events, the marathon</label>
+          <div class="field"><input id="email" name="email" type="email" autocomplete="email" placeholder="your@email.com" required><button class="btn btn-gold" type="submit">Keep me posted</button></div>
+          <p class="msg" id="newsMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="gallery rv">
+      <div class="strip-nav"><span class="mention" style="margin-right:auto;align-self:center">Official visuals</span><button data-dir="-1" aria-label="Previous visual">←</button><button data-dir="1" aria-label="Next visual">→</button></div>
+      <div class="strip" id="strip">
+        <figure><img src="assets/img/visual_cadeau_1080x1350_en.jpg" alt="Christmas visual, portrait format" loading="lazy"><figcaption>Christmas · 1080 × 1350</figcaption></figure>
+        <figure><img src="assets/img/visual_cadeau_1080x1920_en.jpg" alt="Christmas visual, story format" loading="lazy"><figcaption>Story · 1080 × 1920</figcaption></figure>
+        <figure><img src="assets/img/visual_cadeau_1600x900_en.jpg" alt="Christmas visual, landscape format" loading="lazy"><figcaption>Landscape · 1600 × 900</figcaption></figure>
+        <figure><img src="assets/img/packshot-wide.jpg" alt="3D packshot of the book" loading="lazy"><figcaption>Packshot 3D</figcaption></figure>
+        <figure><img src="assets/img/visual_youtube_2560x1440_en.jpg" alt="YouTube banner" loading="lazy"><figcaption>YouTube cover</figcaption></figure>
+        <figure><img src="assets/img/visual_facebook_1640x624_en.jpg" alt="Facebook cover" loading="lazy"><figcaption>Facebook cover</figcaption></figure>
+        <figure><img src="assets/img/back-cover.jpg" alt="Back cover of the book" loading="lazy"><figcaption>Back cover</figcaption></figure>
+      </div>
+    </div>
+    <div style="display:grid;justify-items:center;margin-top:clamp(56px,8vw,96px)">
+      <svg class="shield-fil" width="70" height="168" aria-hidden="true"><use href="#shield"/></svg>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <svg width="52" height="28" aria-hidden="true"><use href="#arcsig"/></svg>
+  <p class="q">“The river does not choose which bank it touches first.”</p>
+  <div class="lisere on" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="fine">Madiba and the Rainbow People — A Fable Inspired by the Life of Nelson Mandela · © 2026 Franck Ghislain Onguene<br>Presented and selected by the jury of the ‘Voix d’Afriques’ 2020 literary contest, organized by Radio France Internationale &amp; Éditions JC Lattès</p>
+</footer>
+
+<div id="seasonPick" role="group" aria-label="Preview campaign season"><button data-season="christmas">Christmas</button><button data-season="bhm">Black History Month</button><button data-season="francophonie">Francophonie</button></div>
+
+<script src="js/data.js"></script>
+<script src="js/illus.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
