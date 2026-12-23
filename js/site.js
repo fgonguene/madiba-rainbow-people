@@ -5,7 +5,7 @@ const CONFIG = {
   release: '2026-12-05',
   // Newsletter: paste a form endpoint (Formspree, Mailchimp form action, Buttondown…) — empty = local confirmation only.
   newsletterEndpoint: '',
-  // Set to true only once the French master of the audiobook exists (marathon of 24 December).
+  // Set to true only once the French master of the audiobook exists (marathon of 25 December).
   frenchMasterReady: false,
   videos: {
     a: { h: 'assets/video/madiba_trailer-a_prophecy_1280x720.mp4', v: 'assets/video/madiba_trailer-a_prophecy_720x1280.mp4' },
